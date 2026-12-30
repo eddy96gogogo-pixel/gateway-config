@@ -3,7 +3,7 @@
 一个独立的、开源的网关配置管理项目：用简洁的 Web 管理页 / JSON API / CLI 维护项目、API Key、服务路由与限流开通，并通过 APISIX Admin API 同步到网关（支持多 Admin 地址故障转移）。
 
 > 本项目为个人学习项目，独立编写，与任何公司无关，不包含任何第三方专有代码或配置。
-> 配套的网关运行项目见 `apisix-gateway-lab`（本仓库只做控制面配置，不包含网关进程）。
+> 配套的网关运行项目见 `apisix-gateway-lab`：https://github.com/eddy96gogogo-pixel/apisix-gateway-lab（本仓库只做控制面配置，不包含网关进程）。
 
 ## 功能
 

@@ -1,0 +1,8 @@
+Gateway Config
+Copyright 2026 Apache-2.0 contributors
+
+This is an independent learning project. It talks to Apache APISIX
+(https://apisix.apache.org/), which is licensed under the Apache License 2.0,
+through its public Admin API.
+
+No proprietary third-party code or configuration is included in this repository.

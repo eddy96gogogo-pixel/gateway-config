@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" font-family="Inter, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <pattern id="grid2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="230" rx="14" fill="url(#bg2)"/>
+  <rect width="1200" height="230" rx="14" fill="url(#grid2)"/>
+  <circle cx="1090" cy="40" r="120" fill="#c4b5fd" opacity="0.10"/>
+  <circle cx="1150" cy="210" r="90" fill="#38bdf8" opacity="0.10"/>
+
+  <text x="56" y="78" font-size="13" letter-spacing="3" fill="#c4b5fd" font-weight="600">FASTAPI · SQLITE · APISIX ADMIN API · SYNC / PRUNE</text>
+  <text x="56" y="132" font-size="44" font-weight="800" fill="#ffffff">Gateway Config</text>
+  <text x="56" y="168" font-size="16" fill="#cbd5e1">APISIX 独立配置管理：页面 / JSON API / CLI · 一键同步与全量对账</text>
+
+  <g font-size="12" font-weight="600">
+    <rect x="56" y="186" width="86" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="99" y="203" text-anchor="middle" fill="#ede9fe">FastAPI</text>
+    <rect x="150" y="186" width="78" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="189" y="203" text-anchor="middle" fill="#ede9fe">SQLite</text>
+    <rect x="236" y="186" width="114" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="293" y="203" text-anchor="middle" fill="#ede9fe">Admin API</text>
+    <rect x="358" y="186" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="400" y="203" text-anchor="middle" fill="#ede9fe">Web UI</text>
+    <rect x="450" y="186" width="92" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="496" y="203" text-anchor="middle" fill="#ede9fe">JSON API</text>
+    <rect x="550" y="186" width="60" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="580" y="203" text-anchor="middle" fill="#ede9fe">CLI</text>
+    <rect x="618" y="186" width="78" height="26" rx="13" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="657" y="203" text-anchor="middle" fill="#ede9fe">pytest</text>
+  </g>
+</svg>
